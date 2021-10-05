@@ -1,6 +1,6 @@
 # Projects
 - Ability to create a project
-    - Pledge goal 
+    - Owner can set the pledge goal 
     - Set the duration of project
     - Users can pledge (donate) to the project
     - Owner can create faq for project
