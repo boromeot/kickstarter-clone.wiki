@@ -1,4 +1,4 @@
-## search
+## Search
 
 - user can use the search bar to search a project by tag or a string/substring
 - upon searching redirects to a new page with search results
