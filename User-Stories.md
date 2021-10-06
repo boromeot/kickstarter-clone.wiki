@@ -3,7 +3,7 @@
 - user can use the search bar to search a project by tag or a string/substring
 - upon searching redirects to a new page with search results
 
-## Backing ProjectS
+## Backing Projects
 - If the user is logged in they can see this.
 - On project page there will be a button/form.
 - The user can enter an amount they want to donate. Upon submit send post request to database updating projects current funding column.
