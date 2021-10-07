@@ -1,4 +1,5 @@
-user: {
+```
+  user: {
   id: 2
   name: 'some name'
   username: 'some username'
@@ -49,3 +50,4 @@ project: {
     }
   }
 }
+```
