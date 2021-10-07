@@ -17,11 +17,11 @@ project: {
   endDate: '2022 01 01'
   risks: 'some risk description'
   faq: {
-    id: {
+    faqId: {
       question: 'some question'
       answer: 'some answer'
     }
-    id: {
+    faqId: {
       question: 'some question'
       answer: 'some answer'
     }
