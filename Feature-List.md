@@ -9,7 +9,7 @@
     - Other users can comment on the project
 
 # Backing Projects
-- Users will have a wallet 
+- Users will not have a wallet 
     - User can pledge (donate) money to projects
 
 # Search 
